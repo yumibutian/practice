@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 // 内容反馈
 @RestController
-@RequestMapping("feedback")
+@RequestMapping("/feedback")
 @RequiredArgsConstructor
 public class FeedbackController {
 

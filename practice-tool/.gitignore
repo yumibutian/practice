@@ -32,6 +32,10 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+### 小程序依赖与构建产物 ###
+miniprogram/node_modules/
+miniprogram/dist/
+
 ### VS Code ###
 .vscode/
 

@@ -9,7 +9,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("practice")
+@RequestMapping("/practice")
 @RequiredArgsConstructor
 public class PracticeController {
 

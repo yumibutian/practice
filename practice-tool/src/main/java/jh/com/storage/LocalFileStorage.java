@@ -16,7 +16,7 @@ import java.nio.file.StandardCopyOption;
 import java.util.UUID;
 
 @Component
-@ConditionalOnProperty(name = "storage.type", havingValue = "local", matchIfMissing = true)
+@ConditionalOnProperty(name = "quiz.storage.type", havingValue = "local", matchIfMissing = true)
 public class LocalFileStorage implements FileStorage {
 
     private final Path root;

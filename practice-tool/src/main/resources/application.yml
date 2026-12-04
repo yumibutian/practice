@@ -73,4 +73,4 @@ quiz:
 logging:
   level:
     # SQL 走日志框架，开发时想看可临时用 LOGGING_LEVEL_COM_QUIZ=debug 提升
-    com.quiz: info
+    jh.com: info

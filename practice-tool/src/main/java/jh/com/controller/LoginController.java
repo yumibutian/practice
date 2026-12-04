@@ -17,7 +17,7 @@ import java.util.Map;
  * 登录
  */
 @RestController
-@RequestMapping("auth")
+@RequestMapping("/auth")
 @Profile({"dev", "local", "test"})
 public class LoginController {
 

@@ -11,7 +11,7 @@ export function uploadFile(filePath, fileId) {
       url: config.baseUrl + `/files/${fileId}/upload`,
       filePath,
       name: 'file',
-      // 后端 /api/** 全量挂 AuthInterceptor，缺 token 必然 UNAUTHORIZED
+      // 上传接口同样在登录拦截范围内，缺 token 会返回 UNAUTHORIZED
       header: authHeader(),
       success: (res) => {
         try {

@@ -18,7 +18,7 @@ import java.util.List;
 
 @Validated
 @RestController
-@RequestMapping("banks")
+@RequestMapping("/banks")
 @RequiredArgsConstructor
 public class BankController {
 

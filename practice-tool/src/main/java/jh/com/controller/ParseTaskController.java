@@ -29,7 +29,7 @@ import java.util.Map;
 
 @Validated
 @RestController
-@RequestMapping("parse")
+@RequestMapping("/parse/tasks")
 @RequiredArgsConstructor
 public class ParseTaskController {
 

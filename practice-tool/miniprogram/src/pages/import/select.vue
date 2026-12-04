@@ -74,6 +74,7 @@ async function handleFile(file) {
   try {
     step.value = '计算文件指纹…'
     const buffer = await readFile(file.path)
+    const fileHash = sha256(toBytes(buffer))
 
     const name = file.name || file.path.split('/').pop() || '未命名文件'
     const ext = (name.includes('.') ? name.split('.').pop() : '').toLowerCase()

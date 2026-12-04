@@ -17,7 +17,7 @@ import java.io.IOException;
 import java.io.InputStream;
 
 @RestController
-@RequestMapping("files")
+@RequestMapping("/files")
 @RequiredArgsConstructor
 public class FileController {
 

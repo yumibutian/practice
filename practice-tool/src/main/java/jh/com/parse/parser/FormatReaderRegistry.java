@@ -3,7 +3,6 @@ package jh.com.parse.parser;
 
 import jh.com.common.BizException;
 import jh.com.common.ErrorCode;
-import org.springframework.stereotype.Service;
 
 import java.util.Comparator;
 import java.util.HashMap;
@@ -11,9 +10,8 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 格式读取器策略类
+ * 格式读取器策略类，由 ParseReaderConfig 统一装配。
  */
-@Service
 public class FormatReaderRegistry {
 
     private final Map<String, FormatReader> byExt = new HashMap<>();
